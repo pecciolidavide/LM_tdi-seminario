@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# AUCTeX
+.auctex-auto/
+
+# File generati da LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.dvi
+*.fdb_latexmk
+*.fls
+*.run.xml
+*.synctex.gz
